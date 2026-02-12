@@ -1,6 +1,6 @@
 <div align="center">
   <h1 align="center">Hi there, I'm Dishank Choudhury! 👋</h1>
-  <h3 align="center">Full Stack Developer | Computer Science Undergrad @ NIT Silchar | ML Enthusiast</h3>
+  <h3 align="center">Full Stack Developer | Computer Science Undergrad @ NIT Silchar | ML Enthusiast | CP Enthusiast</h3>
 </div>
 
 <div align="center">
