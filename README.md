@@ -55,17 +55,17 @@
 
 ### 🚀 Key Projects
 
-#### 🍎 [Ingredient AI Copilot](https://github.com/di35117)
+#### 🍎 [Ingredient AI Copilot](https://github.com/thecodingmage/Ingredient_AI_Copilot)
 *A Next.js web app using Agentic AI to interpret food packaging labels.*
 - **Tech:** Next.js, React, Tailwind CSS, Agentic AI, OCR.
 - Implemented an OCR pipeline for real-time camera feeds and a prompt-based reasoning engine for nutritional verdicts.
 
-#### 📚 [Padho.AI](https://github.com/di35117)
+#### 📚 [Padho.AI](https://padhoai-ten.vercel.app/)
 *An Adaptive Learning System with gamified quizzes.*
 - **Tech:** React, Node.js, FastAPI, Scikit-Learn, Gemini AI.
 - Features a dynamic difficulty adjustment using Decision Tree models and microservices architecture.
 
-#### 🎆 [Incandescence 2026 Official Website](https://github.com/di35117)
+#### 🎆 [Incandescence 2026 Official Website](https://incand.in/)
 *Official college fest website for NIT Silchar.*
 - **Tech:** Next.js, Tailwind CSS, Firebase.
 - Developed the Landing Page and Team sections with complex animations.
@@ -75,9 +75,6 @@
 ### 📊 GitHub Stats
 
 <div align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=di35117&show_icons=true&theme=radical" alt="Dishank's Stats" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=di35117&layout=compact&theme=radical" alt="Top Languages" />
-<br/>
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=di35117&theme=radical" alt="Streak" />
 </div>
 
